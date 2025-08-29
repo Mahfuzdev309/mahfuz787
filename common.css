@@ -1,0 +1,13 @@
+.main {
+    height: 400px;
+    width: 500px;
+    background: greenyellow;
+    display: flex;
+    justify-content: center;
+}
+
+.box1 {
+    height: 150px;
+    width: 150px;
+    background: rgb(4, 252, 248);
+}
